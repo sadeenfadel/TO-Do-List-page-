@@ -1,0 +1,127 @@
+/* Center the card */
+body {
+  background: #f6f3f9; /* lavender background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card container */
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  position: relative;
+}
+
+/* Title */
+#main-title {
+  font-size: 2.5rem;
+  color: #6a0dad;
+  font-family: "Bitcount Single Ink", sans-serif;
+  margin-top: 80px; /* space for the image */
+  margin-bottom: 10px;
+}
+
+/* Paragraph */
+.cool {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Inputs & buttons */
+#comment-input,
+#choices,
+#add-comment-btn,
+#clear-comments-btn {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+#add-comment-btn {
+  background: #8e44ad;
+  color: #fff;
+  border: none;
+  transition: 0.2s;
+}
+#add-comment-btn:hover {
+  background: #732d91;
+}
+
+#clear-comments-btn {
+  background: #f1c40f;
+  color: #333;
+  border: none;
+  transition: 0.2s;
+}
+#clear-comments-btn:hover {
+  background: #d4ac0d;
+}
+
+/* Comments list */
+#comments {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+#comments li {
+  background: #fdfdfd;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.2s;
+}
+#comments li:hover {
+  background: #f9f2ff;
+}
+
+#comments .time {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Circular image */
+#random-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px dotted #8e44ad; /* dotted purple border */
+  position: absolute;
+  top: -100px; /* half its height */
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+}
+
+/* Google link */
+#google-link {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #8e44ad;
+  font-weight: bold;
+}
+#google-link:hover {
+  color: #732d91;
+  text-decoration: underline;
+}
